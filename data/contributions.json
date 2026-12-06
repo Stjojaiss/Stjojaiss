@@ -2,41 +2,6 @@
  "user": "Stjojaiss",
  "days": [
   {
-   "date": "2025-11-30",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-01",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-02",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-03",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-04",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-05",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-06",
-   "level": 0,
-   "count": 0
-  },
-  {
    "date": "2025-12-07",
    "level": 0,
    "count": 0
@@ -1853,14 +1818,19 @@
   },
   {
    "date": "2026-12-05",
+   "level": 1,
+   "count": 1
+  },
+  {
+   "date": "2026-12-06",
    "level": 0,
    "count": 0
   }
  ],
  "stats": {
-  "total": 92,
-  "active_days": 68,
-  "current_streak": 3,
+  "total": 93,
+  "active_days": 69,
+  "current_streak": 4,
   "longest_streak": 56,
   "best_day": {
    "date": "2026-08-03",
